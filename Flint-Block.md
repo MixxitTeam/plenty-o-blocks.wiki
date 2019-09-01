@@ -10,4 +10,4 @@ Any pickaxe can be used to mine a Flint Block.
 
 ## Crafting
 
-![Flint Block Crafting recipe](https://static.jonaskohl.de/mixxit/github/wiki/plenty-o-blocks/crafting_flint_block.png)
+![Flint Block Crafting recipe](https://static.jonaskohl.de/mixxit/github/wiki/plenty-o-blocks/crafting_flint_block.png?2)
